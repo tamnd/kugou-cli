@@ -1,0 +1,10 @@
+title       = "kugou"
+baseURL     = "https://kugou-cli.tamnd.com/"
+description = "Kugou Music (酷狗音乐) from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/kugou-cli"
